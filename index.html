@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafe 13 — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for Cafe 13, Boring Road, Patna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e5a52;--deep:#083f39;--mint:#cdeadd;--coral:#ff6b4a;--sun:#ffb340;--cream:#fff9ec;--ink:#17332e}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Space Grotesk',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--deep);color:#cdeadd;text-align:center;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 16px}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,249,236,.93);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-size:1.8rem;font-weight:800;color:var(--deep);line-height:1}
+.logo span{background:var(--coral);color:#fff;border-radius:10px;padding:1px 10px;display:inline-block;transform:rotate(-3deg)}
+.logo small{display:block;font-family:'Space Grotesk';font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-top:5px}
+.links{display:flex;gap:28px;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.links a:hover{color:var(--coral)}
+.btn{display:inline-block;background:var(--coral);color:#fff;padding:13px 30px;border-radius:999px;font-weight:700;letter-spacing:.03em;transition:.2s;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn.ghost{background:var(--cream);color:var(--deep)}
+.btn.wa{background:#1faa55}
+.hero{position:relative;overflow:hidden;background:radial-gradient(820px 480px at 90% -8%,#ffe3ae,transparent),radial-gradient(680px 480px at -10% 112%,var(--mint),transparent),var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(14,90,82,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(14,90,82,.08) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:80px 0 74px}
+.eyebrow{display:inline-block;letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:var(--deep);font-weight:700;background:var(--sun);border:2px solid var(--ink);border-radius:999px;padding:6px 16px;margin-bottom:22px;transform:rotate(-1.5deg)}
+h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(2.8rem,6vw,4.8rem);line-height:1.02;color:var(--deep);font-weight:800}
+h1 em{color:var(--coral);font-style:normal}
+h1 .u{box-shadow:inset 0 -14px 0 var(--mint)}
+.lede{font-size:1.14rem;font-weight:300;margin:24px 0 32px;max-width:34rem}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero-note{margin-top:18px;font-size:.86rem;color:#4c6b64}
+.poster{position:relative;height:520px}
+.poster .card-main{position:absolute;inset:2% 8% 6% 6%;background:linear-gradient(155deg,var(--teal),var(--deep));border:2px solid var(--ink);border-radius:30px;box-shadow:10px 10px 0 var(--ink);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:38px;color:#eafff5}
+.poster .card-main::before{content:"13";position:absolute;top:-46px;right:6px;font-family:'Bricolage Grotesque';font-size:15rem;font-weight:800;color:rgba(255,255,255,.13);line-height:1}
+.poster .card-main::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 26px,rgba(255,255,255,.05) 26px 27px)}
+.poster b{font-family:'Bricolage Grotesque';font-size:2.3rem;line-height:1.12;position:relative;z-index:1}
+.poster .sub{letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:var(--sun);position:relative;z-index:1;margin-bottom:10px;font-weight:700}
+.sticker{position:absolute;background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:13px 20px;z-index:2}
+.sticker b{font-family:'Bricolage Grotesque';font-size:1.35rem;color:var(--deep);display:block;line-height:1.1}
+.sticker span{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#4c6b64}
+.sticker.one{left:0;top:52px;transform:rotate(-3deg)}
+.sticker.two{right:0;bottom:44px;transform:rotate(2.5deg);background:var(--sun)}
+.marquee{background:var(--coral);color:#fff;border-block:2px solid var(--ink);overflow:hidden;padding:13px 0;font-family:'Bricolage Grotesque';font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.92rem;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.strip{background:var(--deep);color:#cdeadd}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 24px;text-align:center}
+.strip b{font-family:'Bricolage Grotesque';font-size:1.85rem;display:block;color:#fff}
+.strip span{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#93c9b8}
+section{padding:88px 0}
+.sec-head{max-width:660px;margin-bottom:48px}
+.sec-head.center{margin:0 auto 48px;text-align:center}
+h2{font-family:'Bricolage Grotesque';font-size:clamp(2rem,4vw,2.9rem);color:var(--deep);line-height:1.12;font-weight:800}
+h2 em{color:var(--coral);font-style:normal}
+.sec-head p{font-weight:300;margin-top:14px;font-size:1.05rem}
+.sample{display:inline-block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;background:#ffe9c4;color:#9a5b12;padding:4px 12px;border-radius:999px;font-weight:700;vertical-align:middle;margin-left:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:34px 30px;transition:.2s;box-shadow:5px 5px 0 rgba(23,51,46,.14)}
+.card:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.icon{width:58px;height:58px;border-radius:16px;background:var(--mint);border:2px solid var(--ink);display:grid;place-items:center;margin-bottom:20px}
+.card:nth-child(2) .icon{background:#ffe3ae}.card:nth-child(3) .icon{background:#ffd6cb}
+.card h3{font-family:'Bricolage Grotesque';font-size:1.45rem;color:var(--deep);margin-bottom:10px}
+.card p{font-weight:300;font-size:.98rem}
+.card ul{list-style:none;margin-top:18px;border-top:2px dashed #cfe3da}
+.card li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px dashed #cfe3da;font-size:.95rem}
+.card li b{color:var(--coral);font-weight:700;white-space:nowrap}
+.party{background:linear-gradient(125deg,var(--teal),var(--deep));color:#dff5ec;border:2px solid var(--ink);border-radius:34px;padding:62px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;overflow:hidden;position:relative;box-shadow:10px 10px 0 var(--ink)}
+.party::after{content:"13";position:absolute;font-family:'Bricolage Grotesque';font-weight:800;font-size:17rem;color:rgba(255,255,255,.07);right:-10px;top:-70px;line-height:1}
+.party h2{color:#fff}.party p{font-weight:300;margin:16px 0 28px;max-width:31rem}
+.party ul{list-style:none;display:grid;gap:10px;font-weight:300}
+.party li::before{content:"— ";color:var(--sun);font-weight:700}
+.party .price{font-family:'Bricolage Grotesque';font-size:2.2rem;color:var(--sun);position:relative;z-index:1}
+.party .price small{font-family:'Space Grotesk';font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:#93c9b8;display:block}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tile{aspect-ratio:4/5;border-radius:22px;border:2px solid var(--ink);display:flex;align-items:flex-end;padding:20px;color:#fff;font-family:'Bricolage Grotesque';font-size:1.15rem;font-weight:700;position:relative;overflow:hidden;box-shadow:5px 5px 0 rgba(23,51,46,.16)}
+.tile small{position:absolute;top:16px;left:18px;font-family:'Space Grotesk';font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;opacity:.9}
+.tile:nth-child(1){background:linear-gradient(160deg,#14957f,#083f39)}
+.tile:nth-child(2){background:linear-gradient(160deg,#ff8a5c,#e04a26)}
+.tile:nth-child(3){background:linear-gradient(160deg,#ffb340,#d97c16)}
+.tile:nth-child(4){background:linear-gradient(160deg,#0e5a52,#17332e)}
+.tile::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 16%,rgba(255,255,255,.42),transparent 38%),repeating-linear-gradient(115deg,transparent 0 24px,rgba(255,255,255,.07) 24px 25px)}
+.tile span{position:relative;z-index:1}
+.visit{background:#fff;border-block:2px solid var(--ink)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-card{border-radius:24px;padding:36px;background:linear-gradient(160deg,var(--cream),#fdf0d2);border:2px solid var(--ink);box-shadow:5px 5px 0 rgba(23,51,46,.14)}
+.visit-card h3{font-family:'Bricolage Grotesque';font-size:1.55rem;color:var(--deep);margin-bottom:10px}
+.visit-card p{font-weight:300}
+.visit-card ul{list-style:none;margin-top:14px}
+.visit-card li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:2px dashed #d8e6dc;font-size:.96rem}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+form{background:#fff;border:2px solid var(--ink);border-radius:26px;padding:38px;box-shadow:8px 8px 0 var(--ink)}
+label{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#4c6b64;font-weight:700;display:block;margin:16px 0 6px}
+input,select{width:100%;padding:13px 16px;border:2px solid #bcd8cc;border-radius:12px;font-family:inherit;font-size:1rem;background:var(--cream)}
+form .btn{width:100%;text-align:center;margin-top:24px;cursor:pointer;font-size:1rem}
+.form-note{font-size:.82rem;color:#4c6b64;margin-top:14px;text-align:center}
+#thanks{display:none;background:#eef6ec;border:1px solid #cfe3cb;color:#3d6b3a;border-radius:12px;padding:14px;margin-top:16px;text-align:center}
+footer{background:var(--deep);color:#bfe3d4;padding:56px 0 34px;text-align:center}
+footer .logo{color:#fff}
+footer p{font-weight:300;font-size:.92rem;margin-top:14px}
+footer a{color:var(--sun);text-decoration:underline}
+@media(max-width:900px){.links{display:none}.hero-grid,.party,.book,.visit-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.strip .wrap{grid-template-columns:repeat(2,1fr)}.poster{height:420px}.party{padding:42px 28px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<div class="topbar">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav">
+  <a class="logo" href="#">Cafe <span>13</span><small>Boring Road · Patna</small></a>
+  <div class="links"><a href="#about">About</a><a href="#menu">Menu</a><a href="#hangout">Hangouts</a><a href="#visit">Visit</a></div>
+  <a class="btn" href="#booking">Book a table</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow">Patna's first standalone cafe</p>
+    <h1>Your adda, <em>upgraded.</em><br><span class="u">Coffee, crew</span> &amp; good chaos.</h1>
+    <p class="lede">Cafe 13 is where Boring Road's young crowd lands — for cold coffees after class, long talks that run past sunset, and plates worth sharing (or not).</p>
+    <div class="hero-cta"><a class="btn" href="#booking">Book on WhatsApp</a><a class="btn ghost" href="#menu">See sample menu</a></div>
+    <p class="hero-note">1st Floor, Surya Crystal, Boring Road, Patna · Sample hours: 10 AM – 10:30 PM</p>
+  </div>
+  <div class="poster" aria-hidden="true">
+    <div class="card-main"><div class="sub">Since day one</div><b>First of its kind in Patna. Still the hangout.</b></div>
+    <div class="sticker one"><b>4.8 ★</b><span>21 reviews</span></div>
+    <div class="sticker two"><b>No. 13</b><span>Lucky for you</span></div>
+  </div>
+</div></header>
+
+<div class="marquee"><div>Coffee · Shakes · Snacks · Birthdays · Adda · Coffee · Shakes · Snacks · Birthdays · Adda · Coffee · Shakes · Snacks · Birthdays · Adda · Coffee · Shakes · Snacks · Birthdays · Adda ·&nbsp;</div></div>
+
+<div class="strip"><div class="wrap">
+  <div><b>4.8 ★</b><span>Average rating</span></div>
+  <div><b>21</b><span>Reviews</span></div>
+  <div><b>First</b><span>Standalone cafe of Patna</span></div>
+  <div><b>Boring Road</b><span>Surya Crystal, 1st Floor</span></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <div class="sec-head center">
+    <p class="eyebrow">The Vibe</p>
+    <h2>Not just a cafe. <em>A whole scene.</em></h2>
+    <p>Patna's first standalone cafe grew up with its crowd — students, creators, first dates and full friend-groups.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e5a52" stroke-width="1.8"><path d="M4 9h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V9zM17 10h2a2.5 2.5 0 0 1 0 5h-2M7 5c0-1 .8-1.2.8-2M11 5c0-1 .8-1.2.8-2"/></svg></div>
+      <h3>Coffee &amp; Shakes</h3><p>From strong cold coffee to over-the-top shakes — the fuel for every long conversation.</p>
+    </article>
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e5a52" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.4 2.8-5 5.5-5s4.9 1.6 5.5 5M16 5.4a3.2 3.2 0 0 1 0 5.9M17.8 15.3c1.7.7 2.7 2.2 3.1 4.7"/></svg></div>
+      <h3>The Hangout</h3><p>Group tables, birthday corners and zero judgement for ordering dessert first.</p>
+    </article>
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e5a52" stroke-width="1.8"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+      <h3>The Spot</h3><p>1st Floor, Surya Crystal on Boring Road — right where Patna already hangs out.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="menu" style="padding-top:0"><div class="wrap">
+  <div class="sec-head center">
+    <p class="eyebrow">Sample Menu Highlights</p>
+    <h2>Order like <em>a regular</em></h2>
+    <p>Imagine your real menu here — QR-friendly, phone-first, ready for pre-orders. <span class="sample">Sample menu &amp; prices</span></p>
+  </div>
+  <div class="cards">
+    <article class="card"><h3>Sips</h3><p>Coffee, coolers and shakes.</p>
+      <ul><li>Classic cold coffee (sample) <b>₹169*</b></li><li>Cafe latte (sample) <b>₹149*</b></li><li>Oreo shake (sample) <b>₹209*</b></li><li>Blue lagoon cooler (sample) <b>₹159*</b></li></ul></article>
+    <article class="card"><h3>Bites</h3><p>Snacks built for sharing.</p>
+      <ul><li>Cheesy garlic bread (sample) <b>₹189*</b></li><li>Peri-peri fries (sample) <b>₹139*</b></li><li>Veg burger (sample) <b>₹149*</b></li><li>White-sauce pasta (sample) <b>₹249*</b></li></ul></article>
+    <article class="card"><h3>Mains &amp; Sweet</h3><p>When snacks aren't enough.</p>
+      <ul><li>Farmhouse pizza (sample) <b>₹299*</b></li><li>Hakka noodles (sample) <b>₹199*</b></li><li>Sizzling brownie (sample) <b>₹219*</b></li><li>Choco lava cake (sample) <b>₹129*</b></li></ul></article>
+  </div>
+  <p style="text-align:center;margin-top:26px;font-size:.85rem;color:#4c6b64">* Sample placeholder items and prices for illustration — final menu to be set by the cafe.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="party" id="hangout">
+  <div>
+    <p class="eyebrow">Hangouts &amp; Parties</p>
+    <h2>Bring the whole <em style="color:var(--sun)">group chat</em></h2>
+    <p>Birthdays, farewells, club meets and "just because" evenings — book the corner, we'll handle the food and the playlist energy.</p>
+    <ul><li>Birthday decor corners (sample)</li><li>Group combos for students (sample)</li><li>Cake-on-request arrangements (sample)</li></ul>
+    <p style="margin-top:28px"><a class="btn" href="#booking">Plan a hangout</a></p>
+  </div>
+  <div class="price"><small>Sample group combos from</small>₹999* <span style="font-size:1rem">for 4</span></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Gallery</p><h2>Straight from <em>the feed</em></h2>
+  <p>Placeholder tiles — your real cafe, food and crew photos would live here.</p></div>
+  <div class="gallery">
+    <div class="tile"><small>Placeholder</small><span>Signature sips</span></div>
+    <div class="tile"><small>Placeholder</small><span>Birthday corners</span></div>
+    <div class="tile"><small>Placeholder</small><span>The adda tables</span></div>
+    <div class="tile"><small>Placeholder</small><span>Evenings on Boring Road</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Visit Us</p><h2>Find us on <em>Boring Road</em></h2></div>
+  <div class="visit-grid">
+    <div class="visit-card"><h3>Location</h3><p>Cafe 13<br>1st Floor, Surya Crystal, Boring Road, Patna</p>
+      <p style="margin-top:14px"><a href="#booking" style="color:var(--coral);font-weight:700">Book a table →</a></p></div>
+    <div class="visit-card"><h3>Hours <span class="sample">Sample</span></h3>
+      <ul><li>Monday – Friday <b>10 AM – 10:30 PM*</b></li><li>Saturday – Sunday <b>10 AM – 11 PM*</b></li><li>Group bookings <b>By reservation*</b></li></ul>
+      <p style="margin-top:12px;font-size:.85rem;color:#4c6b64">* Sample placeholder hours for illustration.</p></div>
+  </div>
+</div></section>
+
+<section id="booking"><div class="wrap book">
+  <div>
+    <p class="eyebrow">Reserve in Seconds</p>
+    <h2>Booking, as easy as <em>a message</em></h2>
+    <p style="font-weight:300;margin-top:16px;font-size:1.05rem">On the live site, this form can send straight to your WhatsApp — name, crew size, date and occasion. Birthday enquiries land while the group chat is still deciding.</p>
+    <p style="margin-top:22px"><a class="btn wa" href="#booking">Book on WhatsApp</a></p>
+    <p class="hero-note">Concept button — would link to the cafe's real WhatsApp number.</p>
+  </div>
+  <form id="bookForm">
+    <h3 style="font-family:'Bricolage Grotesque';font-size:1.5rem;color:var(--deep)">Book a table / hangout</h3>
+    <label for="n">Your name</label><input id="n" placeholder="e.g. Aarav Kumar" required>
+    <label for="o">Occasion</label><select id="o"><option>Table booking</option><option>Birthday hangout</option><option>Farewell / group meet</option><option>Pre-order for pickup</option></select>
+    <label for="g">Crew size</label><select id="g"><option>2 – 4</option><option>5 – 8</option><option>9 – 15</option><option>15+</option></select>
+    <label for="d">Preferred date</label><input id="d" type="date">
+    <button class="btn" type="submit">Request booking</button>
+    <div id="thanks">This is a concept form — on the live site your request would reach the cafe instantly.</div>
+    <p class="form-note">Demo only · No details are sent or stored</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="logo">Cafe <span>13</span></div>
+  <p>Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p>
+  <p>Designed by <a href="https://pushkar-portfolio-six.vercel.app">Pushkar Mishra</a> · Want a site like this for your business?</p>
+</div></footer>
+<script>
+document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block';});
+</script>
+</body>
+</html>
